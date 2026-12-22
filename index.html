@@ -377,10 +377,11 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
   /* Giriş videosu: klipleri art arda oynat */
   var v=document.getElementById('hv');
   var clips=[23263,40950,45881,40948,23929,40265];
-  var i=0;
+  var i=0,fails=0;
   function load(q){v.src='https://assets.mixkit.co/videos/'+clips[i]+'/'+clips[i]+'-'+q+'.mp4';v.dataset.q=q;var pr=v.play();if(pr&&pr.catch)pr.catch(function(){});}
   v.addEventListener('ended',function(){i=(i+1)%clips.length;load('720')});
-  v.addEventListener('error',function(){if(v.dataset.q==='720'){load('360')}else{i=(i+1)%clips.length;load('720')}});
+  v.addEventListener('playing',function(){fails=0});
+  v.addEventListener('error',function(){if(++fails>12)return;if(v.dataset.q==='720'){load('360')}else{i=(i+1)%clips.length;load('720')}});
   load('720');
   var els=document.querySelectorAll('.rv');
   if('IntersectionObserver' in window){
