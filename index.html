@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Samed Gültekin | İstanbul Muay Thai, Kick Boks ve Yakın Savunma Özel Ders</title>
-<meta name="description" content="Samed Gültekin: İstanbul Anadolu ve Avrupa Yakası'nda birebir özel ders. 20 yıllık deneyimli, siyah kuşak üzeri Kıdemli Yakın Savunma Eğitmeni ve Muay Thai Marmara Bölge Hakemi: Muay Thai, Kick Boks, Wushu Kung Fu, Ju Jitsu, yakın savunma, VIP yakın koruma, makam şoförlüğü, ileri atış ve sürüş teknikleri.">
+<title>Samed Gültekin | Dünya Şampiyonu · İstanbul Muay Thai Özel Ders</title>
+<meta name="description" content="Dünya şampiyonu Samed Gültekin ile İstanbul Anadolu ve Avrupa Yakası'nda birebir özel ders. IFMA Elite Dünya Şampiyonu, U24, FISU ve Dünya Gençler Muaythai altın madalyaları. 20 yıllık deneyimli, siyah kuşak üzeri Kıdemli Yakın Savunma Eğitmeni ve Muay Thai Marmara Bölge Hakemi: Muay Thai, Kick Boks, Wushu Kung Fu, Ju Jitsu, yakın savunma, VIP yakın koruma, makam şoförlüğü, ileri atış ve sürüş teknikleri.">
 <meta name="keywords" content="Samed Gültekin, İstanbul muay thai özel ders, İstanbul kick boks özel ders, İstanbul yakın savunma, İstanbul ju jitsu, İstanbul wushu kung fu, Anadolu Yakası özel ders, Avrupa Yakası özel ders, özel ders, birebir özel ders, yakın savunma, muay thai, kick boks, wushu kung fu, ju jitsu, wing chun, jeet kune do, vip yakın koruma eğitimi, makam şoförlüğü eğitimi, ileri seviye atış, ileri seviye sürüş, öz savunma">
 <link rel="canonical" href="https://dovusokulu.com/">
 <meta name="theme-color" content="#0b0b0c">
@@ -31,6 +31,7 @@
       "url": "https://dovusokulu.com/",
       "telephone": "+905334687080",
       "jobTitle": "Kıdemli Yakın Savunma Eğitmeni, Antrenör, Muay Thai Marmara Bölge Hakemi",
+      "award": ["IFMA Elite Büyükler Dünya Muaythai Şampiyonası – Altın Madalya","U24 Dünya Muaythai Şampiyonası – Altın Madalya","FISU Dünya Üniversiteler Dövüş Sporları Şampiyonası (Muaythai) – Altın Madalya","Dünya Gençler Muaythai Şampiyonası – Altın Madalya"],
       "description": "20 yılı aşkın deneyimle Muay Thai, Kick Boks, Wushu Kung Fu, Ju Jitsu ve yakın savunmada siyah kuşak üzeri eğitmen. İstanbul'da birebir özel ders veriyor.",
       "knowsAbout": ["Muay Thai","Kick Boks","Wushu Kung Fu","Ju Jitsu","Yakın Savunma","Wing Chun","Jeet Kune Do","VIP Yakın Koruma","Makam Şoförlüğü"],
       "workLocation": {"@type":"Place","name":"İstanbul","address":{"@type":"PostalAddress","addressLocality":"İstanbul","addressCountry":"TR"}}
@@ -196,6 +197,50 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 .rv{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
 .rv.in{opacity:1;transform:none}
 
+
+/* Champion */
+:root{--gold:#e0b04f;--gold2:#ffd77a}
+.champ{position:relative;padding:90px 0;background:radial-gradient(ellipse at 50% 0%,rgba(224,176,79,.16),transparent 60%),#0d0c0a;border-top:1px solid #2b2416;border-bottom:1px solid #2b2416;overflow:hidden}
+.champ .eyebrow{color:var(--gold2)}
+.champ h2{font-size:clamp(2.2rem,6vw,4rem)}
+.champ h2 em{font-style:normal;background:linear-gradient(90deg,var(--gold),var(--gold2),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+.years{display:flex;flex-wrap:wrap;gap:14px;margin:30px 0 44px}
+.year{font-family:Oswald,sans-serif;font-weight:700;font-size:1.6rem;padding:10px 22px;border-radius:50px;border:1.5px solid var(--gold);color:var(--gold2);background:rgba(224,176,79,.07)}
+.medals{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.medal{position:relative;padding:30px 24px 26px;border-radius:14px;background:linear-gradient(160deg,#1c1810,#110f0b);border:1px solid #3a3020;text-align:center;transition:transform .25s,border-color .25s}
+.medal:hover{transform:translateY(-5px);border-color:var(--gold)}
+.medal .m{width:70px;height:70px;margin:0 auto 18px;border-radius:50%;display:grid;place-items:center;font-family:Oswald,sans-serif;font-weight:700;font-size:1.6rem;color:#3a2a06;background:radial-gradient(circle at 35% 30%,#fff1c4,var(--gold) 55%,#9a7020);box-shadow:0 0 0 5px rgba(224,176,79,.15),0 10px 30px rgba(224,176,79,.25)}
+.medal h3{font-size:1.12rem;margin-bottom:8px;line-height:1.25}
+.medal p{color:var(--gold2);font-weight:600;font-size:.9rem;letter-spacing:.06em;text-transform:uppercase}
+.champ .cta{margin-top:44px}
+.btn-gold{background:linear-gradient(90deg,var(--gold),var(--gold2));color:#2a1e04}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(224,176,79,.35)}
+
+/* Video bands */
+.vband{position:relative;min-height:78vh;display:flex;align-items:center;overflow:hidden;padding:110px 0;background:#000}
+.vband video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(.2) contrast(1.05)}
+.vband::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.88),rgba(0,0,0,.45) 60%,rgba(0,0,0,.25))}
+.vband.right::after{background:linear-gradient(270deg,rgba(0,0,0,.88),rgba(0,0,0,.45) 60%,rgba(0,0,0,.25))}
+.vband .wrap{position:relative;z-index:2}
+.vband.right .wrap{display:flex;justify-content:flex-end}
+.vband .box{max-width:560px}
+.vband h2{font-size:clamp(2.2rem,5.5vw,3.8rem);margin-bottom:18px}
+.vband p{color:#d4d4da;margin-bottom:28px}
+.kanji{position:absolute;right:4%;top:50%;transform:translateY(-50%);z-index:1;font-size:clamp(8rem,22vw,18rem);font-weight:900;color:rgba(215,20,26,.16);font-family:serif;line-height:1;pointer-events:none}
+.vband.right .kanji{right:auto;left:4%}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.tags span{font-size:.85rem;padding:6px 14px;border-radius:50px;border:1px solid rgba(255,255,255,.25);color:#e6e6ea}
+@media (max-width:960px){.medals{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:760px){
+  .medals{grid-template-columns:1fr 1fr;gap:12px}
+  .medal{padding:22px 14px}
+  .medal .m{width:56px;height:56px;font-size:1.3rem}
+  .medal h3{font-size:.98rem}
+  .year{font-size:1.25rem;padding:8px 16px}
+  .vband{min-height:70vh}
+  .vband::after,.vband.right::after{background:linear-gradient(0deg,rgba(0,0,0,.92) 10%,rgba(0,0,0,.5))}
+  .vband.right .wrap{justify-content:flex-start}
+}
 @media (max-width:960px){
   .about{grid-template-columns:1fr;gap:40px}
   .grid{grid-template-columns:repeat(2,1fr)}
@@ -245,6 +290,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
     <a href="#" class="logo" aria-label="Dövüş Okulu ana sayfa"><b>DO</b>Dövüş Okulu</a>
     <button class="burger" aria-label="Menüyü aç" aria-expanded="false"><span></span><span></span><span></span></button>
     <nav class="menu">
+      <a href="#sampiyonluklar">Şampiyonluklar</a>
       <a href="#hakkimda">Hakkımda</a>
       <a href="#branslar">Branşlar</a>
       <a href="#egitimler">Özel Eğitimler</a>
@@ -259,17 +305,38 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 <section class="hero">
   <video id="hv" autoplay muted playsinline preload="auto" aria-hidden="true"></video>
   <div class="wrap">
-    <span class="eyebrow">Samed Gültekin · İstanbul birebir özel ders</span>
+    <span class="eyebrow">Dünya Şampiyonu · Samed Gültekin</span>
     <h1>Gerçek tekniği <em>ustasından</em> öğren</h1>
     <p>20 yıllık deneyimli, siyah kuşak üzeri Kıdemli Yakın Savunma Eğitmeni <b>Samed Gültekin</b> ile İstanbul Anadolu ve Avrupa Yakası'nda Muay Thai, Kick Boks, Wushu Kung Fu, Ju Jitsu ve VIP yakın koruma eğitimleri. Program tamamen sana göre hazırlanır.</p>
     <div class="cta">
       <a href="tel:+905334687080" class="btn btn-red"><svg><use href="#i-phone"/></svg>0533 468 70 80</a>
       <a href="https://wa.me/905334687080?text=Merhaba%2C%20%C3%B6zel%20ders%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." class="btn btn-wa" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>WhatsApp'tan Yaz</a>
+      <a href="#sampiyonluklar" class="btn btn-ghost">Şampiyonluklar</a>
     </div>
     <div class="stats">
+      <div class="stat"><strong style="color:#ffd77a">4× Dünya</strong><span>Şampiyonu · Altın madalya</span></div>
       <div class="stat"><strong>20+</strong><span>Yıllık deneyim</span></div>
       <div class="stat"><strong>Siyah Kuşak</strong><span>ve üzeri dereceler</span></div>
       <div class="stat"><strong>Bölge Hakemi</strong><span>Muay Thai, Marmara</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="champ" id="sampiyonluklar">
+  <div class="wrap">
+    <span class="eyebrow">Şampiyonluklar</span>
+    <h2>Dört kez <em>Dünya Şampiyonu</em></h2>
+    <p class="lead">Samed Gültekin, Muaythai'de dünya şampiyonalarında dört altın madalya kazandı. Ringde kanıtlanmış teknik, şimdi birebir özel derste seninle.</p>
+    <div class="years"><span class="year">2009</span><span class="year">2011</span><span class="year">2013</span><span class="year">2015</span></div>
+    <div class="medals">
+      <div class="medal rv"><div class="m">1.</div><h3 lang="en">IFMA Elite</h3><h3>Büyükler Dünya Şampiyonası</h3><p>Altın madalya</p></div>
+      <div class="medal rv"><div class="m">1.</div><h3>U24 Dünya <span lang="en">Muaythai</span> Şampiyonası</h3><p>Altın madalya</p></div>
+      <div class="medal rv"><div class="m">1.</div><h3 lang="en">FISU</h3><h3>Dünya Üniversiteler Dövüş Sporları (<span lang="en">Muaythai</span>)</h3><p>Altın madalya</p></div>
+      <div class="medal rv"><div class="m">1.</div><h3>Dünya Gençler <span lang="en">Muaythai</span> Şampiyonası</h3><p>Altın madalya</p></div>
+    </div>
+    <div class="cta">
+      <a href="tel:+905334687080" class="btn btn-gold"><svg><use href="#i-phone"/></svg>Şampiyondan Ders Al</a>
+      <a href="#egitimler" class="btn btn-ghost">Eğitimleri İncele</a>
     </div>
   </div>
 </section>
@@ -284,6 +351,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
     <div class="badge-card rv">
       <h3>Samed Gültekin</h3>
       <ul class="creds">
+        <li><svg><use href="#i-check"/></svg><span><b>4 kez Muaythai Dünya Şampiyonu</b> (2009, 2011, 2013, 2015)</span></li>
         <li><svg><use href="#i-check"/></svg><span><b>Kıdemli Yakın Savunma Eğitmeni</b> ve Antrenör</span></li>
         <li><svg><use href="#i-check"/></svg><span>Muay Thai, Kick Boks, Wushu Kung Fu, Ju Jitsu ve Dünya Yakın Savunma Anti Terör federasyonlarında <b>siyah kuşak üzeri</b></span></li>
         <li><svg><use href="#i-check"/></svg><span><b>Muay Thai Marmara Bölge Hakemi</b></span></li>
@@ -317,6 +385,21 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
   </div>
 </section>
 
+<section class="vband right" id="uzakdogu">
+  <video class="bv" data-clips="49576,49577,49232,49578,36564" muted playsinline preload="none" aria-hidden="true"></video>
+  <div class="kanji" aria-hidden="true">武</div>
+  <div class="wrap"><div class="box rv">
+    <span class="eyebrow">Uzak Doğu dövüş sanatları</span>
+    <h2>Disiplin, denge, <em style="font-style:normal;color:var(--red2)">ustalık</em></h2>
+    <p>Wushu Kung Fu'nun akıcılığı, Wing Chun'un merkez hattı ve Jeet Kune Do'nun yalınlığı. Ahşap kukla (Muk Yan Jong) çalışmalarıyla refleks, yapı ve yakın mesafe hâkimiyeti.</p>
+    <div class="tags"><span>Wushu Kung Fu</span><span lang="en">Wing Chun</span><span lang="en">Jeet Kune Do</span><span>Ahşap kukla</span><span>Ju Jitsu</span></div>
+    <div class="cta">
+      <a href="https://wa.me/905334687080?text=Merhaba%2C%20Uzak%20Do%C4%9Fu%20dersleri%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." class="btn btn-red" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Uzak Doğu Dersleri</a>
+      <a href="#branslar" class="btn btn-ghost">Tüm Branşlar</a>
+    </div>
+  </div></div>
+</section>
+
 <section id="egitimler">
   <div class="wrap">
     <span class="eyebrow">Profesyonel eğitimler</span>
@@ -333,6 +416,20 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
       <div class="pro-item rv"><span class="num">08</span><div><h3>Teçhizatsız Yakın Savunma</h3><p>Hiçbir ekipman olmadan, yalnızca beden ve teknikle kendini ve başkasını koruma.</p></div></div>
     </div>
   </div>
+</section>
+
+<section class="vband">
+  <video class="bv" data-clips="40276,23646,45874,40267,23916" muted playsinline preload="none" aria-hidden="true"></video>
+  <div class="kanji" aria-hidden="true">拳</div>
+  <div class="wrap"><div class="box rv">
+    <span class="eyebrow">Ringden gerçek hayata</span>
+    <h2>Şampiyonluk tekniği, birebir</h2>
+    <p>Dünya şampiyonalarında altın madalya getiren antrenman sistemi; kondisyon, teknik ve zihinsel dayanıklılıkla sana özel uyarlanır.</p>
+    <div class="cta">
+      <a href="tel:+905334687080" class="btn btn-red"><svg><use href="#i-phone"/></svg>Hemen Ara</a>
+      <a href="https://wa.me/905334687080?text=Merhaba%2C%20%C3%B6zel%20ders%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." class="btn btn-wa" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Deneme Dersi Sor</a>
+    </div>
+  </div></div>
 </section>
 
 <section class="alt">
@@ -421,6 +518,20 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
   v.addEventListener('playing',function(){fails=0});
   v.addEventListener('error',function(){if(++fails>12)return;if(v.dataset.q==='720'){load('360')}else{i=(i+1)%clips.length;load('720')}});
   load('720');
+  /* Video bantları: görünürken oynat */
+  document.querySelectorAll('.bv').forEach(function(bv){
+    var cl=bv.dataset.clips.split(','),k=0,f=0,started=false;
+    function ld(q){bv.src='https://assets.mixkit.co/videos/'+cl[k]+'/'+cl[k]+'-'+q+'.mp4';bv.dataset.q=q;var pr=bv.play();if(pr&&pr.catch)pr.catch(function(){});}
+    bv.addEventListener('ended',function(){k=(k+1)%cl.length;ld('720')});
+    bv.addEventListener('playing',function(){f=0});
+    bv.addEventListener('error',function(){if(++f>10)return;if(bv.dataset.q==='720'){ld('360')}else{k=(k+1)%cl.length;ld('720')}});
+    if('IntersectionObserver' in window){
+      new IntersectionObserver(function(es){es.forEach(function(e){
+        if(e.isIntersecting){if(!started){started=true;ld('720')}else{var pr=bv.play();if(pr&&pr.catch)pr.catch(function(){})}}
+        else if(started){bv.pause()}
+      })},{threshold:.15}).observe(bv);
+    } else ld('720');
+  });
   var els=document.querySelectorAll('.rv');
   if('IntersectionObserver' in window){
     var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
