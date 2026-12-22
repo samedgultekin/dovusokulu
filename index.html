@@ -89,7 +89,9 @@ section{padding:96px 0}
 /* Header */
 header{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
 header.solid{background:rgba(11,11,12,.92);backdrop-filter:blur(10px);border-color:var(--line)}
-.nav{display:flex;align-items:center;justify-content:space-between;height:72px}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:28px;height:72px}
+.logo{flex:none}
+@media (max-width:1100px) and (min-width:761px){.menu{gap:18px;font-size:.88rem}}
 .logo{display:flex;align-items:center;gap:10px;font-family:Oswald,sans-serif;font-weight:700;font-size:1.45rem;letter-spacing:.06em;text-transform:uppercase}
 .logo b{background:var(--red);color:#fff;border-radius:6px;padding:2px 8px;font-size:1.05rem}
 .menu{display:flex;gap:28px;align-items:center;font-weight:500;font-size:.95rem}
