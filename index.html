@@ -155,9 +155,6 @@ header.solid{background:rgba(11,11,12,.92);backdrop-filter:blur(10px);border-col
 .photo{position:relative;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--card)}
 .photo img{width:100%;height:auto}
 .about .photo{margin-bottom:22px}
-.about .bar+.photo{margin:32px 0 0}
-.pro-head{display:grid;grid-template-columns:1.15fr 1fr;gap:56px;align-items:center}
-@media (max-width:960px){.pro-head{grid-template-columns:1fr;gap:32px}}
 
 /* Cards */
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:48px}
@@ -170,11 +167,18 @@ header.solid{background:rgba(11,11,12,.92);backdrop-filter:blur(10px);border-col
 .alt{background:var(--bg2)}
 
 /* Special trainings */
-.pro{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:48px}
+.pro{display:grid;grid-template-columns:repeat(6,1fr);gap:18px;margin-top:48px}
+.pro>*{grid-column:span 3}
+.pro>.pro-third,.pro>.pro-photo{grid-column:span 2}
 .pro-item{display:flex;gap:20px;padding:26px;border-radius:12px;background:linear-gradient(135deg,#1a1a1d,#141416);border:1px solid var(--line);border-left:4px solid var(--red)}
 .pro-item .num{font-family:Oswald,sans-serif;font-size:1.9rem;font-weight:700;color:var(--red2);line-height:1;min-width:44px}
 .pro-item h3{font-size:1.25rem;margin-bottom:6px}
 .pro-item p{color:var(--muted);font-size:.95rem}
+
+.pro-photo{flex-direction:column;gap:0;padding:0;overflow:hidden}
+.pro-photo .photo{border:0;border-radius:0}
+.pro-photo .photo img{aspect-ratio:1;object-fit:cover}
+.pro-body{display:flex;gap:20px;padding:24px}
 
 /* Steps */
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:48px;counter-reset:s}
@@ -276,6 +280,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
   .menu a:not(.btn){padding:14px 0;border-bottom:1px solid var(--line)}
   .menu .btn{margin-top:16px;justify-content:center}
   .grid,.pro{grid-template-columns:1fr}
+  .pro>*,.pro>.pro-third,.pro>.pro-photo{grid-column:auto}
   .hero::after{background:linear-gradient(0deg,rgba(8,8,9,.95) 0%,rgba(8,8,9,.65) 60%,rgba(8,8,9,.55) 100%)}
   .stats{gap:18px 28px}
   .stat strong{font-size:1.8rem}
@@ -395,7 +400,6 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
       <p class="lead">Bugün bu müsabaka tecrübesini antrenörlükle birleştiriyorum. Kurucusu olduğum Samed Gültekin Dövüş Okulu'nda her yaştan ve seviyeden sporcuya teknik, kondisyon ve savunma disiplinlerinde birebir eğitim veriyorum. Birebir derste tüm dikkat sende olur: duruşun, nefesin, mesafen ve refleksin anında düzeltilir.</p>
       <p class="lead">Ringde hakemlik ve yıllarca sporcu yetiştirme tecrübesiyle; ister kondisyon ve özgüven için başla, ister müsabakaya hazırlan, ister profesyonel yakın koruma becerileri kazan. Her programın merkezinde güvenlik, disiplin ve gerçek hayatta işe yarayan teknik var.</p>
       <div class="bar"></div>
-      <figure class="photo"><img src="img/samed-gultekin-polonya.jpg" width="1078" height="1032" alt="Samed Gültekin Polonya'da bir mağazanın önünde" loading="lazy"></figure>
     </div>
   </div>
 </section>
@@ -433,22 +437,18 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 
 <section id="egitimler">
   <div class="wrap">
-    <div class="pro-head"><div>
     <span class="eyebrow">Profesyonel eğitimler</span>
     <h2 class="title">Özel ve ileri seviye programlar</h2>
     <p class="lead">Güvenlik sektöründe çalışanlar, çalışmak isteyenler ve kendini bir üst seviyeye taşımak isteyenler için birebir planlanan eğitimler.</p>
-    </div>
-    <figure class="photo"><img src="img/samed-gultekin-ileri-atis-teknikleri.jpg" width="1080" height="1032" alt="Samed Gültekin ağaçlık alanda atış duruşunda nişan alırken" loading="lazy"></figure>
-    </div>
     <div class="pro">
       <div class="pro-item rv"><span class="num">01</span><div><h3>Birebir Özel Ders</h3><p>Seviyene, hedefine ve programına göre tamamen kişiye özel antrenman.</p></div></div>
       <div class="pro-item rv"><span class="num">02</span><div><h3>VIP Yakın Koruma Eğitimi</h3><p>Koruma formasyonları, tehdit analizi, eskort ve koruma altındaki kişiyi güvenle tahliye etme.</p></div></div>
-      <div class="pro-item rv"><span class="num">03</span><div><h3>Makam Şoförlüğü Eğitimi</h3><p>Protokol kuralları, güvenli araç kullanımı ve koruma ekibiyle uyumlu sürüş disiplini.</p></div></div>
-      <div class="pro-item rv"><span class="num">04</span><div><h3>İleri Seviye Atış Teknikleri</h3><p>Güvenlik kuralları önceliğinde duruş, nişan, tetik kontrolü ve stres altında atış disiplini.</p></div></div>
-      <div class="pro-item rv"><span class="num">05</span><div><h3>İleri Seviye Sürüş Teknikleri</h3><p>Defansif sürüş, ani durum yönetimi ve araç hâkimiyeti.</p></div></div>
-      <div class="pro-item rv"><span class="num">06</span><div><h3>Saldırı ve Savunma Teknikleri</h3><p>Tehdidi okuma, mesafe kontrolü, savunma ve etkili karşı hamle.</p></div></div>
-      <div class="pro-item rv"><span class="num">07</span><div><h3>Teçhizatlı Yakın Savunma</h3><p>Görev ekipmanıyla hareket, ekipman koruma ve teçhizatlıyken etkili savunma.</p></div></div>
-      <div class="pro-item rv"><span class="num">08</span><div><h3>Teçhizatsız Yakın Savunma</h3><p>Hiçbir ekipman olmadan, yalnızca beden ve teknikle kendini ve başkasını koruma.</p></div></div>
+      <div class="pro-item pro-third rv"><span class="num">03</span><div><h3>Makam Şoförlüğü Eğitimi</h3><p>Protokol kuralları, güvenli araç kullanımı ve koruma ekibiyle uyumlu sürüş disiplini.</p></div></div>
+      <div class="pro-item pro-third rv"><span class="num">04</span><div><h3>İleri Seviye Sürüş Teknikleri</h3><p>Defansif sürüş, ani durum yönetimi ve araç hâkimiyeti.</p></div></div>
+      <div class="pro-item pro-third rv"><span class="num">05</span><div><h3>Saldırı ve Savunma Teknikleri</h3><p>Tehdidi okuma, mesafe kontrolü, savunma ve etkili karşı hamle.</p></div></div>
+      <div class="pro-item pro-photo rv"><figure class="photo"><img src="img/samed-gultekin-ileri-atis-teknikleri.jpg" width="1080" height="1032" alt="Samed Gültekin ağaçlık alanda atış duruşunda nişan alırken" loading="lazy"></figure><div class="pro-body"><span class="num">06</span><div><h3>İleri Seviye Atış Teknikleri</h3><p>Güvenlik kuralları önceliğinde duruş, nişan, tetik kontrolü ve stres altında atış disiplini.</p></div></div></div>
+      <div class="pro-item pro-photo rv"><figure class="photo"><img src="img/samed-gultekin-polonya.jpg" width="1078" height="1032" alt="Samed Gültekin Polonya'da bir mağazanın önünde" loading="lazy"></figure><div class="pro-body"><span class="num">07</span><div><h3>Teçhizatlı Yakın Savunma</h3><p>Görev ekipmanıyla hareket, ekipman koruma ve teçhizatlıyken etkili savunma.</p></div></div></div>
+      <div class="pro-item pro-photo rv"><figure class="photo"><img src="img/samed-gultekin-yakin-savunma-egitmeni.jpg" width="1080" height="1068" alt="Yakın savunma eğitmeni Samed Gültekin savunma duruşunda" loading="lazy"></figure><div class="pro-body"><span class="num">08</span><div><h3>Teçhizatsız Yakın Savunma</h3><p>Hiçbir ekipman olmadan, yalnızca beden ve teknikle kendini ve başkasını koruma.</p></div></div></div>
     </div>
   </div>
 </section>
