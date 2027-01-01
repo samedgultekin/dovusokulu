@@ -15,6 +15,11 @@
 <meta name="author" content="Samed Gültekin">
 <meta property="og:description" content="Muay Thai, Kick Boks, Wushu Kung Fu, Ju Jitsu, yakın savunma ve VIP yakın koruma eğitimleri. Hemen arayın veya WhatsApp'tan yazın.">
 <meta property="og:url" content="https://dovusokulu.com/">
+<meta property="og:image" content="https://dovusokulu.com/img/samed-gultekin-yakin-savunma-egitmeni.jpg">
+<meta property="og:image:width" content="1080">
+<meta property="og:image:height" content="1068">
+<meta property="og:image:alt" content="Yakın savunma eğitmeni Samed Gültekin savunma duruşunda">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23d7141a'/%3E%3Ctext x='32' y='44' font-family='Arial Black,Arial' font-weight='900' font-size='30' text-anchor='middle' fill='%23fff'%3EDO%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -28,6 +33,7 @@
       "@type": "Person",
       "@id": "https://dovusokulu.com/#samed",
       "name": "Samed Gültekin",
+      "image": "https://dovusokulu.com/img/samed-gultekin-yakin-savunma-egitmeni.jpg",
       "url": "https://dovusokulu.com/",
       "telephone": "+905334687080",
       "jobTitle": "Kıdemli Yakın Savunma Eğitmeni, Antrenör, Muay Thai Marmara Bölge Hakemi",
@@ -40,6 +46,7 @@
       "@type": "ProfessionalService",
       "@id": "https://dovusokulu.com/#okul",
       "name": "Dövüş Okulu – Samed Gültekin",
+      "image": "https://dovusokulu.com/img/samed-gultekin-yakin-savunma-egitmeni.jpg",
       "url": "https://dovusokulu.com/",
       "telephone": "+905334687080",
       "founder": {"@id":"https://dovusokulu.com/#samed"},
@@ -143,6 +150,17 @@ header.solid{background:rgba(11,11,12,.92);backdrop-filter:blur(10px);border-col
 .creds svg{flex:none;width:22px;height:22px;color:var(--red2);margin-top:3px}
 .about p+p{margin-top:16px}
 .about .lead{max-width:none}
+
+/* Photos */
+.photo{position:relative;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--card)}
+.photo img{width:100%;height:auto}
+.photo figcaption{padding:14px 18px;color:#d4d4da;font-size:.95rem;line-height:1.5;border-top:3px solid var(--red)}
+.about .photo{margin-bottom:22px}
+.champ-row{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}
+.champ .photo{border-color:#3a3020}
+.champ .photo figcaption{border-top-color:var(--gold)}
+.pro-head{display:grid;grid-template-columns:1.15fr 1fr;gap:56px;align-items:center}
+@media (max-width:960px){.champ-row,.pro-head{grid-template-columns:1fr;gap:32px}}
 
 /* Cards */
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:48px}
@@ -336,6 +354,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
     <h2><em>Dünya Şampiyonu</em></h2>
     <p class="lead">Dünya şampiyonu Samed Gültekin, 2018'de Polonya Uluslararası Açık Wushu Kung Fu Şampiyonası'nda Tuishou branşında altın madalya kazanarak uluslararası birincilik elde etti. Müsabakada kanıtlanmış teknik, şimdi birebir özel derste seninle.</p>
     <div class="years"><span class="year">2018</span></div>
+    <div class="champ-row">
     <div class="medals single">
       <div class="medal rv">
         <div class="m">1.</div>
@@ -343,6 +362,8 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
         <p style="color:var(--muted);text-transform:none;letter-spacing:0;font-weight:500;margin:6px 0 14px">PZWushu · <span lang="en">Polish Open Wushu Championships</span></p>
         <p>Tuishou · Altın madalya</p>
       </div>
+    </div>
+    <figure class="photo"><img src="img/samed-gultekin-polonya.jpg" width="1078" height="1032" alt="Samed Gültekin Polonya'da bir mağazanın önünde" loading="lazy"><figcaption>Samed Gültekin, Polonya</figcaption></figure>
     </div>
     <div class="cta">
       <a href="tel:+905334687080" class="btn btn-gold"><svg><use href="#i-phone"/></svg>Şampiyondan Ders Al</a>
@@ -358,6 +379,8 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 
 <section id="hakkimda">
   <div class="wrap about">
+    <div>
+    <figure class="photo"><img src="img/samed-gultekin-yakin-savunma-egitmeni.jpg" width="1080" height="1068" alt="Yakın savunma eğitmeni Samed Gültekin savunma duruşunda" loading="lazy"><figcaption>Samed Gültekin, Kıdemli Yakın Savunma Eğitmeni. Doğru duruş, açık eller ve mesafe kontrolü savunmanın temelidir.</figcaption></figure>
     <div class="badge-card rv">
       <h3>Samed Gültekin</h3>
       <ul class="creds">
@@ -369,6 +392,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
         <li><svg><use href="#i-check"/></svg><span>Wing Chun ve Jeet Kune Do çalışmaları</span></li>
         <li><svg><use href="#i-check"/></svg><span><b>20 yılı aşkın</b> aktif spor ve eğitmenlik deneyimi</span></li>
       </ul>
+    </div>
     </div>
     <div class="rv">
       <span class="eyebrow">Hakkımda</span>
@@ -414,9 +438,13 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 
 <section id="egitimler">
   <div class="wrap">
+    <div class="pro-head"><div>
     <span class="eyebrow">Profesyonel eğitimler</span>
     <h2 class="title">Özel ve ileri seviye programlar</h2>
     <p class="lead">Güvenlik sektöründe çalışanlar, çalışmak isteyenler ve kendini bir üst seviyeye taşımak isteyenler için birebir planlanan eğitimler.</p>
+    </div>
+    <figure class="photo"><img src="img/samed-gultekin-ileri-atis-teknikleri.jpg" width="1080" height="1032" alt="Samed Gültekin ağaçlık alanda atış duruşunda nişan alırken" loading="lazy"><figcaption>Atış duruşu: denge, nişan ve kontrol. Önce güvenlik, sonra teknik.</figcaption></figure>
+    </div>
     <div class="pro">
       <div class="pro-item rv"><span class="num">01</span><div><h3>Birebir Özel Ders</h3><p>Seviyene, hedefine ve programına göre tamamen kişiye özel antrenman.</p></div></div>
       <div class="pro-item rv"><span class="num">02</span><div><h3>VIP Yakın Koruma Eğitimi</h3><p>Koruma formasyonları, tehdit analizi, eskort ve koruma altındaki kişiyi güvenle tahliye etme.</p></div></div>
